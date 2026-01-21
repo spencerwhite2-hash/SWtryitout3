@@ -24,4 +24,4 @@ find_program(VALGRIND "valgrind")
 if(VALGRIND)
 	add_custom_target(valgrind
     COMMAND "${VALGRIND}" --tool=memcheck --leak-check=yes --show-reachable=yes --error-exitcode=1 $<TARGET_FILE:${APP_EXECUTABLE}>)
-endif()
+endif() 
